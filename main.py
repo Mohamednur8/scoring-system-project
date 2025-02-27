@@ -342,9 +342,20 @@ def event(num):
 
 while True:
     option = menue()
-    number1=participent(option)
-    participent(option)
-    event(number1)
+    if option == "1":
+        number1 = participent(option)
+        if number1 == "1":
+            team(number1)
+        elif number1 == "2":
+            indviduale(number1)
+    elif option == "2":
+        event(option)
+    elif option == "3":
+        # Handle scoring system (you can implement this)
+        pass
+    elif option == "4":
+        print("Exiting program. Goodbye!")
+        break
 
 
 
