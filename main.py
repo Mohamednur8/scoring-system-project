@@ -132,8 +132,10 @@ def login_system():
         remaining_attempts = 3 - attempts
         if remaining_attempts > 0:
             print(f"You have {remaining_attempts} attempts remaining.")
+        elif remaining_attempts == 0:
+            print("Too many failed attempts. Access denied.")
+            exit()  # This will completely stop the program after 3 failed attempts
 
-    print("Too many failed attempts. Access denied.")
     return False
 
 
