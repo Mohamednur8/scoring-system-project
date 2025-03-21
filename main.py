@@ -113,7 +113,7 @@ list_of_passwords = ["123"]
 
 def login_system():
     attempts = 0
-    while attempts < 3:
+    while attempts < 5 :
         log_in_username = input("please enter your username: ")
         log_in_password = input("please enter password: ")
 
@@ -129,12 +129,12 @@ def login_system():
             print("Username not found. Try again.")
 
         attempts += 1
-        remaining_attempts = 3 - attempts
+        remaining_attempts = 5 - attempts
         if remaining_attempts > 0:
             print(f"You have {remaining_attempts} attempts remaining.")
         elif remaining_attempts == 0:
             print("Too many failed attempts. Access denied.")
-            exit()  # This will completely stop the program after 3 failed attempts
+            exit() 
 
     return False
 
