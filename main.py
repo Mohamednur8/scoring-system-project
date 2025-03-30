@@ -7,7 +7,7 @@ def team(number1):
         1.Add team members/team 
         2.List teams members/team
         3.Delete team memeber
-        4.Edit team member/ team name  """)
+        4.Edit team member/ team name  """) 
         number12= input(
             "please select a one of the options above.(enter the numbers next to it 1-4): ")
 
